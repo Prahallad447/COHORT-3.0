@@ -1,0 +1,30 @@
+/* @font-face {
+    font-family: horror;
+    /* src: url(./Blood\ Victim\ Zombie.ttf); */
+   /* src: url(./);
+} */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body,html{
+    height: 100%;
+    width: 100%;
+}
+h2{
+    font-family: horror;
+    font-size: 100px;
+    color: red;
+}
+.dii{
+    border: 1px solid rgb(29, 220, 99);
+    height: 40%;
+    width: 40%;
+    /* background: linear-gradient(to top,rgb(230, 5, 5),rgb(13, 13, 236),rgb(221, 129, 8)); */
+    background: conic-gradient(
+#003c87,blue,green,yellow);
+
+}
+

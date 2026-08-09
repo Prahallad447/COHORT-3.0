@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'helvetica neue';
+}
+html,
+body {
+    height: 100%;
+    width: 100%;
+    background-color: black;
+}
+
+nav{
+    height: 80px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: rgb(94, 94, 183);
+    color: #eee5e5;
+    /* font-size: 30px; */
+
+}
+h4{
+    font-size: 30px;
+    position: relative;
+    cursor: pointer;
+}
+h4::after{
+    content: "";
+    height: 2px;
+    width: 0%;
+    position: absolute;
+    display: inline-block;
+    background-color: aquamarine;
+    bottom: 0%;
+    left: 0%;
+    /* left: 50%; */
+    transition: all 0.2s ease-in;
+    /* transform: translateX(-50%); */
+}
+h4:hover::after{
+    width: 100%;
+}
+button{
+    padding:15px 30px;
+    font-size: 20px;
+    margin: 100px;
+    border-radius: 20px;
+    color: aquamarine;
+    background-color: transparent;
+    border: 2px solid rgb(212, 229, 241);
+    font-weight: 600;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+    transition: all ease 0.3s;
+}
+button::after{
+    content: "";
+    height: 50px;
+    width: 50px;
+    background: linear-gradient(rgb(25, 232, 163) ,rgb(6, 56, 36));
+    position: absolute;
+    left: 50%;
+    top:50%;
+    transform: translate(-50%,-50%)scale(0);
+    border-radius: 50%;
+    z-index: -1;
+    transition: all ease-in 0.3s;
+}
+button:hover::after{
+    transform: translate(-50%,-50%)scale(3.5);
+}
+button:hover{
+    color: white;
+    cursor: pointer;
+}
+
+.box1{
+    height: 40vmax;
+    width: 40vmax;
+    background-color: rgb(252, 153, 32);
+    clip-path: polygon(32% 54%, 100% 0, 48% 50%, 100% 100%, 43% 59%, 5% 100%, 0% 20%);
+}
